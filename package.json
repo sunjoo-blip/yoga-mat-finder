@@ -8,7 +8,8 @@
     "build": "next build",
     "start": "next start",
     "typecheck": "tsc --noEmit",
-    "dist": "tsx scripts/distribution.ts"
+    "dist": "tsx scripts/distribution.ts",
+    "dist:style": "tsx scripts/style-distribution.ts"
   },
   "dependencies": {
     "html-to-image": "^1.11.13",

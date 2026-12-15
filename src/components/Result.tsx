@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useRef, useState } from "react";
 import { buyLink, priceText, type Mat } from "@/data/mats";
 import { QUESTIONS } from "@/data/questions";
@@ -139,6 +140,11 @@ export default function Result({ result, answers, name, onRetry }: Props) {
           <span className="cta-main">오붓에서 내 근처 요가원 찾기</span>
         </span>
       </a>
+
+      <Link className="cross-link" href="/style" onClick={() => track("cross_click", { to: "style", mat: best.mat.id })}>
+        <span className="cross-sub">어떤 수업부터 들을지 고민이라면</span>
+        <span className="cross-main">🧘‍♀️ 나한테 맞는 요가 스타일 테스트 →</span>
+      </Link>
 
       <div className="actions">
         <button className="btn primary" onClick={saveImage}>

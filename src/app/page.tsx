@@ -1,9 +1,9 @@
-import Quiz from "@/components/Quiz";
+import Hub from "@/components/Hub";
 
 export default function Home() {
   return (
     <main className="shell">
-      <Quiz />
+      <Hub />
     </main>
   );
 }
